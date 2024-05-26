@@ -1,2 +1,1 @@
-[
-](https://asset.cloudinary.com/djuzk5um3/38c99cf3e134ade7da8a40531e9ce67e)
+https://res.cloudinary.com/djuzk5um3/image/upload/v1716761531/SkyHighOps/SkyHighOp02_k205oh.png
