@@ -1,1 +1,1 @@
-[[SkyHighOps_Wireframe.pdf](https://github.com/andresam321/SkyHighOps/files/15448886/SkyHighOps_Wireframe.pdf)](https://asset.cloudinary.com/djuzk5um3/fdaa3b5942c1cc8e8c49a0e9c8a5b9a1)
+[wuberEats-database-schema]: https://res.cloudinary.com/dyr9v2ynr/image/upload/v1715722885/bound2_pi5pi4.png
