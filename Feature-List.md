@@ -1,17 +1,38 @@
 # MVP List
 
-FauxTwitterClone, a Twitter clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.
+SkyHigh Ops is an aircraft management application where employees can assign planes to certain parking spots, add owners to a plane, have fuel orders displayed on a monitor screen for employees to respond to, and much more.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like fauxtweeting and fauxliking posts).
-* Logged in users are directed to their profile page which displays their fauxtweets.
-* Logged out users are directed to a page displaying several recent fauxtweets.
+* employees can sign up, log in, and log out.
+* employees can use a demo log in to try the site.
+* employees can't use certain features without logging in (like creating a parking and adding an aircraft).
+* Logged in employees are directed to their profile page which displays planes at the current parking spots.
 
-## 2. FauxTweets
+## 2. Parking Spot
 
-* Logged in users can post fauxtweets.
-* Logged in users can edit and delete their own fauxtweets.
-* All users can view a sampling of the most recent fauxtweets.
+* Employees can add a parking spot to the DB.
+* Employees can update the parking spot with a new aircraft.
+* Employees can delete the parking spot with.
+* Parking Spot will be displayed at the home page
+
+## 3. Aircraft
+
+* Employees can add an aircraft to the parking spot.
+* Employees can update the aircraft info tailnumber, model etc.
+* Employees can delete aircraft for whatever reason.
+* Employees can display the aircraft info.
+
+## 4. Owner
+
+* Employees can add an owner to the aircraft.
+* Employees can update the owner info firstname, lastname, notes,etc.
+* Employees can delete an owner for whatever reason.
+* Employees can display a list of owners that belong to the aircraft.
+
+## 5. Fuel Order
+
+* Employees can add a fuel order under a specific owners name
+* Employees can update the fuel order and change the, fuel amount ,date ,etc.
+* Employees can delete an the fuel order if owners decides to change their mind.
+* Employees will see a list of all fuel orders.
