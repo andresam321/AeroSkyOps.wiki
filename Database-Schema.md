@@ -2,7 +2,7 @@
 
 ![SkyHighOps-database-schema]
 
-[SkyHighOps-database-schema]: https://res.cloudinary.com/djuzk5um3/image/upload/v1716761499/SkyHighOps/Untitled_2_b7ghw2.png
+[SkyHighOps-database-schema]: https://res.cloudinary.com/djuzk5um3/image/upload/v1716837363/SkyHighOps/Untitled_2_wlu752.png
 
 
 ## `User`
