@@ -36,3 +36,10 @@ SkyHigh Ops is an aircraft management application where employees can assign pla
 * Employees can update the fuel order and change the, fuel amount ,date ,etc.
 * Employees can delete an the fuel order if owners decides to change their mind.
 * Employees will see a list of all fuel orders.
+
+## 6. Bonus Features
+
+* Employees can search for all aircrafts
+* Implement flightaware api to see if the airplane is parked or flying.
+* Implement an equipment tables to make sure all fueling trucks are serviced in timed.
+* Implement task to do of the day where an employee has to focus on this specific task right away.
