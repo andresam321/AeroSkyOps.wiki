@@ -1,8 +1,8 @@
 ## Database Schema Design
 
-![SkyHighOps-database-schema]
+![AeroSkyOps-database-schema]
 
-[SkyHighOps-database-schema]: https://res.cloudinary.com/djuzk5um3/image/upload/v1716838468/SkyHighOps/Untitled_5_jhg4nq.png
+[AeroSkyOps-database-schema]: https://res.cloudinary.com/djuzk5um3/image/upload/v1716838468/SkyHighOps/Untitled_5_jhg4nq.png
 
 
 ## `User`
